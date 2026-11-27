@@ -1,0 +1,73 @@
+/* Estilos del listado que ya usa la vista de Clientes. */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+body{
+     font-family: 'Montserrat', sans-serif;
+     background-color: rgb(233, 233, 16);
+    height: 100%;
+    width: 100%;
+}
+.panel { 
+
+    background: white; 
+    border-radius: 1rem; 
+    padding: 1.25rem; 
+
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+}
+
+th, td { 
+    padding: .85rem; 
+    border-bottom: 1px solid #e4e8e5; 
+}
+
+th { 
+    background: #e2f5e9; 
+}
+
+#GYM {
+    color: green;
+}
+
+.Datos_clientes a{
+    color: green;
+}
+
+.cuadro1{
+    width: 47%;
+    height: 40%;
+    background-color: rgb(237, 248, 221);
+    border-radius: 10px;
+}
+
+.Datos_clientes{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.buscador {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding: 0 15px;
+    border-radius: 20px;
+}
+
+.list-group{
+    height: 300px;
+    overflow-y: auto;
+}
+
+.nav{
+    font-family: 'Anton', sans-serif;
+}
+/* Oscurece ligeramente el historial detrás del detalle de compra. */
+body:has(#detalle-compra-modal) .modal-backdrop {
+    --bs-backdrop-opacity: .25;
+}

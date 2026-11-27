@@ -1,0 +1,11 @@
+/* Bootstrap pone los paneles en fila. Desde 768 px cada uno ocupa la mitad. */
+@media (min-width: 768px) {
+    .contenedor_ventas > .abajo_ventas,
+    .contenedor_ventas > .detalle_venta {
+        width: 50%;
+    }
+}
+
+.contenedor_ventas .panel {
+    height: 100%;
+}

@@ -1,0 +1,9 @@
+.separacion {
+    padding-top: 20px;
+}
+
+/* Solo la tabla se desplaza cuando supera esta altura. */
+.separacion .table-responsive {
+    max-height: 300px;
+    overflow-y: auto;
+}
